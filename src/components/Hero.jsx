@@ -31,7 +31,7 @@ export default function Hero() {
             </h1>
             
             {/* Rotating tagline in styled container */}
-            <div className="flex items-center gap-2 rounded-full px-3 sm:px-5 md:w-[30vh] lg:w-[65vh] w-70 py-2 sm:py-2.5 mb-2 overflow-hidden bg-[#08254e]/10 border border-[#08254e]/30 shadow-lg">
+            <div className="inline-flex items-center gap-2 rounded-full px-4 sm:px-5 py-2 sm:py-2.5 mb-2 bg-[#08254e]/10 border border-[#08254e]/30 shadow-lg">
               <RotatingText 
                 texts={[
                   'Educational Consultant | Conference Speaker',
@@ -39,8 +39,8 @@ export default function Hero() {
                 ]}
                 rotationInterval={5000}
                 staggerDuration={1.0}
-                className="h-7 sm:h-8 lg:h-9 flex items-center justify-center overflow-hidden"
-                textClassName="text-sm sm:text-base lg:text-lg text-[#08254e] font-bold leading-snug truncate"
+                className="h-7 sm:h-8 lg:h-9 flex items-center justify-center"
+                textClassName="text-sm sm:text-base lg:text-lg text-[#08254e] font-bold leading-snug"
               />
             </div>
             
