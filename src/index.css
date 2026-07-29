@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Poppins", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes bounce-interval {
+  0%, 78%, 100% { transform: translateY(0); }
+  84% { transform: translateY(-8px); }
+  90% { transform: translateY(0); }
+  95% { transform: translateY(-4px); }
+}
+
+.animate-bounce-interval {
+  animation: bounce-interval 3s ease-in-out infinite;
+}
+.animate-bounce-intervals {
+  animation: bounce-interval 3.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-bounce-interval,
+  .animate-bounce-intervals {
+    animation: none !important;
+  }
+}

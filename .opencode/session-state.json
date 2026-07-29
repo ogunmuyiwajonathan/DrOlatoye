@@ -1,0 +1,52 @@
+{
+  "project": "dr-olatoye-site",
+  "plan_path": "C:\\Users\\User\\Desktop\\Dr Olatoye\\dr-olatoye-site\\.opencode\\plans\\2026-07-27-footer-cta-strip.md",
+  "created": "2026-07-27",
+  "updated": "2026-07-27T00:00:00Z",
+  "steps": [
+    {
+      "id": 1,
+      "task": "Create Footer.jsx with CTA strip component",
+      "files": ["src/components/Footer.jsx"],
+      "covers": ["CTA strip UI", "layout", "responsive", "WhatsApp links"],
+      "dependencies": [],
+      "status": "pending",
+      "verified_by": null,
+      "verified_at": null,
+      "blocker": null
+    },
+    {
+      "id": 2,
+      "task": "Update App.jsx to import and render Footer",
+      "files": ["src/App.jsx"],
+      "covers": ["Integrate Footer into app"],
+      "dependencies": [1],
+      "status": "pending",
+      "verified_by": null,
+      "verified_at": null,
+      "blocker": null
+    },
+    {
+      "id": 3,
+      "task": "Start dev server and verify visual output",
+      "files": [],
+      "covers": ["Visual verification", "responsive testing", "console errors"],
+      "dependencies": [1, 2],
+      "status": "pending",
+      "verified_by": null,
+      "verified_at": null,
+      "blocker": null
+    },
+    {
+      "id": 4,
+      "task": "Run linter and fix any issues",
+      "files": [],
+      "covers": ["Code quality"],
+      "dependencies": [1, 2],
+      "status": "pending",
+      "verified_by": null,
+      "verified_at": null,
+      "blocker": null
+    }
+  ]
+}
