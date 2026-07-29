@@ -95,7 +95,7 @@ export default function Footer() {
           </div>
 
           {/* Right Panel - Free Samples */}
-          <div className="lg:flex-3 rounded-xl bg-[#fbcf51] p-2.5 overflow-hidden min-h-[220px] mt-5 lg:mt-5 shadow-sm flex flex-col justify-between border-2 border-gray-50">
+          <div className="lg:flex-[3] rounded-xl bg-[#fbcf51] p-2.5 overflow-hidden min-h-[220px] mt-5 lg:mt-5 shadow-sm flex flex-col justify-between border-2 border-gray-50">
             
             {/* Header Banner */}
             <div className="bg-[#d30808] text-white font-black text-center text-lg lg:text-xl py-1.5 px-2 rounded-lg shadow-sm border border-red-800 tracking-wide">
@@ -130,7 +130,7 @@ export default function Footer() {
                 href={WHATSAPP_PRIMARY}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#0048ba] hover:bg-[#003380] text-white font-extrabold text-sm lg:text-base px-4 py-1.5 rounded-full shadow-md transition-transform hover:scale-105 border border-blue-900 animate-bounce-interval"
+                className="inline-flex items-center gap-2 bg-[#0048ba] hover:bg-[#003380] text-white font-extrabold text-sm lg:text-base px-4 py-1.5 rounded-full shadow-md btn-press hover:scale-105 border border-blue-900 animate-bounce-interval"
               >
                 <span className="bg-white text-[#0048ba] rounded-full p-1 flex items-center justify-center">
                   <FaDownload className="w-3 h-3" />
@@ -145,7 +145,7 @@ export default function Footer() {
       </AnimatedSection>
 
       {/* Middle Section: Contact & Follow (Green) */}
-      <AnimatedSection id="contact" className="bg-[#008000] py-3 px-4 lg:px-8 border-y-2 border-[#006600] scroll-mt-20 lg:scroll-mt-[70px] lg:hidden">
+      <AnimatedSection id="contact" className="bg-[#008000] py-3 px-4 lg:px-8 border-y-2 border-[#006600] scroll-mt-20 lg:scroll-mt-[70px]">
         <div className="mx-auto max-w-7xl flex flex-col lg:flex-row items-center lg:items-stretch justify-between gap-4 lg:gap-6">
           
           {/* Left Column: Heading + Contact Items */}
@@ -210,16 +210,16 @@ export default function Footer() {
           <div className="bg-[#FFCC00] rounded-xl px-5 py-2.5 flex flex-col items-center justify-center min-w-[220px] shadow-lg border-b-4 border-yellow-600 w-full lg:w-auto">
             <h3 className="text-black font-black text-base mb-2">FOLLOW ME</h3>
             <div className="flex items-center gap-2.5">
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#1877F2] flex items-center justify-center hover:scale-105 transition-transform shadow-md">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#1877F2] flex items-center justify-center hover:scale-105 btn-press shadow-md">
                 <FaFacebookF className="w-4 h-4 text-white" />
               </a>
-              <a href={WHATSAPP_PRIMARY} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#25D366] flex items-center justify-center hover:scale-105 transition-transform shadow-md">
+              <a href={WHATSAPP_PRIMARY} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#25D366] flex items-center justify-center hover:scale-105 btn-press shadow-md">
                 <FaWhatsapp className="w-5 h-5 text-white" />
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#FF0000] flex items-center justify-center hover:scale-105 transition-transform shadow-md">
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#FF0000] flex items-center justify-center hover:scale-105 btn-press shadow-md">
                 <FaYoutube className="w-4 h-4 text-white" />
               </a>
-              <a href="https://t.me" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#0088cc] flex items-center justify-center hover:scale-105 transition-transform shadow-md">
+              <a href="https://t.me" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#0088cc] flex items-center justify-center hover:scale-105 btn-press shadow-md">
                 <FaTelegram className="w-4 h-4 text-white" />
               </a>
             </div>
@@ -229,7 +229,7 @@ export default function Footer() {
       </AnimatedSection>
 
       {/* Bottom Section: CTA & Permanent Link (Navy) */}
-      <AnimatedSection className="bg-[#001A33] py-8 px-4 lg:px-8">
+      <AnimatedSection variant="slideUp" className="bg-[#001A33] py-8 px-4 lg:px-8">
         <div className="mx-auto max-w-7xl flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-4">
 
           {/* Left: CTA */}

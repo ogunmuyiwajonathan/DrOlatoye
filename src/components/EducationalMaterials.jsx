@@ -86,8 +86,8 @@ const materials = [
 
 export default function EducationalMaterials() {
   return (
-    <AnimatedSection className="w-full bg-white py-10 px-4 lg:px-8 font-sans">
-      <div className="max-w-350 mx-auto">
+    <AnimatedSection variant="scaleFade" className="w-full bg-white py-10 px-4 lg:px-8 font-sans">
+      <div className="max-w-7xl mx-auto">
 
         {/* Section Header */}
         <div className="flex justify-center mb-8">
@@ -149,18 +149,15 @@ export default function EducationalMaterials() {
 
               {/* Buttons */}
               <div className="px-3 pb-4 flex flex-col gap-2 mt-auto">
-                <a
-                  href={item.downloadLink}
-                  className="flex items-center justify-center gap-2 bg-orange-400 hover:bg-[#e67e00]  text-white font-bold text-xs py-2.5 rounded-lg transition-colors duration-200 shadow-sm uppercase tracking-wide"
-                >
+                <button disabled className="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-400 bg-gray-100 px-3 py-1.5 rounded-md cursor-not-allowed opacity-70">
                   <FaDownload className="w-3 h-3" />
-                  Download Sample
-                </a>
+                  Coming Soon
+                </button>
                 <a
                   href={item.whatsappLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 bg-[#008000] hover:bg-green-700 text-white font-bold text-xs py-2.5 rounded-lg transition-colors duration-200 shadow-sm uppercase tracking-wide"
+                  className="flex items-center justify-center gap-2 bg-[#00db40] hover:bg-[#00c038] text-white font-bold text-xs py-2.5 rounded-lg btn-press shadow-sm uppercase tracking-wide"
                 >
                   <FaWhatsapp className="w-4 h-4" />
                   Order on WhatsApp

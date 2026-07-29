@@ -1,41 +1,18 @@
 import { motion, useReducedMotion } from "framer-motion";
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 24 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.5, ease: [0.22, 0.85, 0.32, 1] },
-  },
-};
+import { fadeUp, fadeIn, slideFromLeft, slideFromRight, scaleFade, slideUp, fadeUpItem, staggerContainer } from "./variants";
 
-const fadeUpItem = {
-  hidden: { opacity: 0, y: 20 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.45, ease: [0.22, 0.85, 0.32, 1] },
-  },
-};
-
-const staggerContainer = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.05,
-    },
-  },
-};
-
-export function AnimatedSection({ className = "", children, ...props }) {
+export function AnimatedSection({ variant = "fadeUp", className = "", children, ...props }) {
   const prefersReducedMotion = useReducedMotion();
   const motionProps = prefersReducedMotion
     ? { initial: "visible", animate: "visible" }
     : { initial: "hidden", whileInView: "visible", viewport: { once: true, amount: 0.2 } };
 
+  const variants = { fadeUp, fadeIn, slideLeft: slideFromLeft, slideRight: slideFromRight, scaleFade, slideUp };
+  const selectedVariant = variants[variant] || fadeUp;
+
   return (
-    <motion.section className={className} variants={fadeUp} {...motionProps} {...props}>
+    <motion.section className={className} variants={selectedVariant} {...motionProps} {...props}>
       {children}
     </motion.section>
   );

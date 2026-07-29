@@ -65,7 +65,7 @@ export default function Navbar() {
         scrolled ? 'shadow-[0_4px_20px_rgba(0,0,0,0.35)]' : ''
       }`}
     >
-      <div className="max-w-350 mx-auto px-4 lg:px-8">
+      <div className="max-w-7xl mx-auto px-4 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-17.5">
 
           {/* LEFT: Logo / Identity */}
@@ -127,7 +127,7 @@ export default function Navbar() {
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 bg-[#25D366] hover:bg-green-500 text-white font-bold text-xs lg:text-sm px-3 lg:px-4 py-2 rounded-full transition-colors duration-200 shadow-md flex-shrink-0 animate-bounce-intervals"
+              className="flex items-center gap-2 bg-[#00db40] hover:bg-[#00c038] text-white font-bold text-xs lg:text-sm px-3 lg:px-4 py-2 rounded-full transition-transform btn-press shadow-md flex-shrink-0 animate-bounce-intervals"
             >
               <FaWhatsapp className="w-4 h-4" />
               <span className="hidden sm:inline">Chat Now</span>
@@ -136,7 +136,7 @@ export default function Navbar() {
             {/* Hamburger — mobile only */}
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="lg:hidden text-white/80 hover:text-white transition-colors p-1"
+              className="lg:hidden text-white/80 hover:text-white btn-press p-1"
               aria-label="Toggle menu"
             >
               {isOpen ? <FaTimes className="w-5 h-5" /> : <FaBars className="w-5 h-5" />}
@@ -171,7 +171,7 @@ export default function Navbar() {
                 className={`
                   flex items-center px-4 py-3 rounded-lg text-sm font-medium transition-colors duration-150
                   ${isActive
-                    ? 'bg-[#FFCC00]/10 text-[#FFCC00] border-l-4 border-[#FFCC00]'
+                    ? 'bg-[#FFCC00]/10 text-[#FFCC00]'
                     : 'text-white/75 hover:text-white hover:bg-white/5'
                   }
                 `}
