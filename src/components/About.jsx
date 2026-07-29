@@ -1,6 +1,6 @@
 ﻿import { motion } from 'framer-motion';
 import { AnimatedSection } from './AnimatedSection';
-import { fadeUp } from './variants';
+import { slideLeftSoft, slideRightSoft } from './variants';
 
 export default function About() {
   return (
@@ -18,7 +18,7 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center mb-0">
 
           {/* Left: Profile Image — fades up */}
-          <motion.div variants={fadeUp} className="lg:col-span-5 flex justify-center">
+          <motion.div variants={slideLeftSoft} className="lg:col-span-5 flex justify-center">
             <div className="w-full max-w-[360px] bg-white rounded-3xl p-3 shadow-md border border-gray-100 flex items-center justify-center overflow-hidden">
               <img
                 src="/images/about.png"
@@ -29,7 +29,7 @@ export default function About() {
           </motion.div>
 
           {/* Right: Content & Mission — fades up */}
-          <motion.div variants={fadeUp} className="lg:col-span-7 flex flex-col justify-center">
+          <motion.div variants={slideRightSoft} className="lg:col-span-7 flex px-2 flex-col justify-center">
             <p className="text-gray-700 text-base sm:text-lg leading-relaxed mb-4 font-normal">
               I am an Educational Consultant with over 30 years of experience helping private
               schools across Nigeria achieve excellence. I have authored over 40 educational

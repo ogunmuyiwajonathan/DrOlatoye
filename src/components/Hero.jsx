@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
+import RotatingText from './RotatingText';
 
 export default function Hero() {
   const statsRef = useRef(null);
@@ -14,8 +15,8 @@ export default function Hero() {
           
           {/* LEFT COLUMN */}
           <motion.div
-            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
-            whileInView={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 1, y: 0 }}
+            initial={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 0, x: -20, y: 12 }}
+            whileInView={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 1, x: 0, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.65, ease: 'easeOut' }}
           >
@@ -29,14 +30,23 @@ export default function Hero() {
               DR. OLATOYE<br />TAIWO AKEEM
             </h1>
             
-            {/* Subtitle */}
-            <p className="text-[11px] sm:text-sm lg:text-base text-[#2E7D32] font-medium mt-1.5">
-              Educational Consultant | School Revitalization Expert | Author | Conference Speaker
-            </p>
+            {/* Rotating tagline in styled container */}
+            <div className="flex items-center gap-2 rounded-full px-3 sm:px-5 md:w-[30vh] lg:w-[65vh] w-70 py-2 sm:py-2.5 mb-2 overflow-hidden bg-[#08254e]/10 border border-[#08254e]/30 shadow-lg">
+              <RotatingText h
+                texts={[
+                  'Educational Consultant | Conference Speaker',
+                  'School Revitalization Expert | Author',
+                ]}
+                rotationInterval={5000}
+                staggerDuration={1.0}
+                className="h-7 sm:h-8 lg:h-9 flex items-center justify-center overflow-hidden"
+                textClassName="text-[11px] sm:text-sm lg:text-base text-[#08254e] font-bold leading-snug truncate"
+              />
+            </div>
             
             {/* Green banner - arrow shape */}
             <div className="mt-3 relative">
-              <div className="bg-[#2E7D32] text-white font-bold text-sm sm:text-base lg:text-lg py-3 px-6 pr-10 rounded-r-sm inline-block" style={{ clipPath: 'polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%)' }}>
+              <div className="bg-[#2E7D32] text-white font-bold text-sm sm:text-base lg:text-lg py-3 px-4 sm:px-6 pr-8 sm:pr-10 rounded-r-sm inline-block" style={{ clipPath: 'polygon(0 0, 92% 0, 100% 50%, 92% 100%, 0 100%)' }}>
                 Helping Schools Grow in Excellence,<br className="hidden sm:block" /> Enrolment and Profitability
               </div>
             </div>
@@ -118,8 +128,8 @@ export default function Hero() {
           {/* RIGHT: Transform card */}
           <motion.div
             className="flex lg:flex justify-center"
-            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
-            whileInView={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 1, y: 0 }}
+            initial={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 0, x: 20, y: 12 }}
+            whileInView={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 1, x: 0, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.65, ease: 'easeOut' }}
           >

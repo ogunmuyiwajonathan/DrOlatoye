@@ -93,7 +93,7 @@ export default function Navbar() {
 
           {/* CENTER-RIGHT: Desktop Nav Links */}
           <div className="hidden lg:flex items-center gap-1 xl:gap-2">
-            {navLinks.map(({ label, href }) => {
+            {navLinks.filter(({ label }) => label !== 'Contact').map(({ label, href }) => {
               const isActive = activeSection === href.replace('#', '');
               return (
                 <a
