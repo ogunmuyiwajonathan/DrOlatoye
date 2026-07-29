@@ -49,6 +49,17 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -60,5 +71,10 @@ h1, h2, h3, h4, h5, h6 {
   .animate-bounce-interval,
   .animate-bounce-intervals {
     animation: none !important;
+  }
+
+  .animate-shimmer {
+    animation: none !important;
+    background: #e5e7eb !important;
   }
 }
