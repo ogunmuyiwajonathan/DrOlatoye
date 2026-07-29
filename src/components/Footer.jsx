@@ -25,7 +25,7 @@ export default function Footer() {
           {/* Left Panel - Testimonial Card */}
           <div className="relative lg:flex-[7] pt-5">
             {/* Navy Badge */}
-            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-10 bg-[#0a5496] text-white font-bold text-lg px-8 py-2 rounded-md whitespace-nowrap shadow-md">
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 z-10 bg-[#0a5496] text-white font-bold text-base sm:text-lg px-5 sm:px-8 py-2 rounded-md whitespace-nowrap shadow-md">
               WHAT SCHOOL OWNERS SAY
             </div>
 
@@ -207,7 +207,7 @@ export default function Footer() {
           </div>
 
           {/* Right Column: Follow Me Box */}
-          <div className="bg-[#FFCC00] rounded-xl px-5 py-2.5 flex flex-col items-center justify-center min-w-[220px] shadow-lg border-b-4 border-yellow-600 w-full lg:w-auto">
+          <div className="bg-[#FFCC00] rounded-xl px-5 py-2.5 flex flex-col items-center justify-center shadow-lg border-b-4 border-yellow-600 w-full lg:w-auto">
             <h3 className="text-black font-black text-base mb-2">FOLLOW ME</h3>
             <div className="flex items-center gap-2.5">
               <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-md bg-[#1877F2] flex items-center justify-center hover:scale-105 btn-press shadow-md">
@@ -233,13 +233,13 @@ export default function Footer() {
         <div className="mx-auto max-w-7xl flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-4">
 
           {/* Left: CTA */}
-          <div className="lg:flex-[3] flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 text-center sm:text-left">
-            <img className="h-20 object-contain animate-[float_3s_ease-in-out_infinite]" src="/images/cta-rocket.png" alt="Rocket CTA" />
-            <div className="flex flex-col">
-              <h3 className="text-white font-black text-lg lg:text-[22px] leading-tight mb-1">
+          <div className="lg:flex-[3] flex w-full min-w-0 flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 text-center sm:text-left">
+            <img className="h-16 sm:h-20 object-contain animate-[float_3s_ease-in-out_infinite] flex-shrink-0" src="/images/cta-rocket.png" alt="Rocket CTA" />
+            <div className="flex w-full min-w-0 flex-col items-center sm:items-start">
+              <h3 className="max-w-full break-words text-white font-black text-base sm:text-lg lg:text-[22px] leading-tight mb-1">
                 READY TO TAKE YOUR SCHOOL TO THE NEXT LEVEL?
               </h3>
-              <a href={WHATSAPP_PRIMARY} target="_blank" rel="noopener noreferrer" className="text-[#FFCC00] font-bold tracking-wide text-base lg:text-[19px] underline w-max mx-auto sm:mx-0">
+              <a href={WHATSAPP_PRIMARY} target="_blank" rel="noopener noreferrer" className="max-w-full break-words text-[#FFCC00] font-bold tracking-normal sm:tracking-wide text-sm sm:text-base lg:text-[19px] leading-snug underline">
                 Click the WhatsApp Link Now and Let&apos;s Talk!
               </a>
             </div>

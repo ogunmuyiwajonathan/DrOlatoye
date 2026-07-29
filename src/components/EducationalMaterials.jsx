@@ -91,7 +91,7 @@ export default function EducationalMaterials() {
 
         {/* Section Header */}
         <div className="flex justify-center mb-8">
-          <div className="bg-[#8f034e] text-white font-black text-sm sm:text-xl lg:text-2xl px-6 sm:px-10 py-3 rounded-lg shadow-lg tracking-wide uppercase whitespace-nowrap w-fit mx-auto">
+          <div className="bg-[#8f034e] text-white font-black text-sm sm:text-xl lg:text-2xl px-4 sm:px-10 py-3 rounded-lg shadow-lg tracking-wide uppercase text-center w-fit mx-auto">
             Educational Materials
           </div>
         </div>
@@ -149,10 +149,13 @@ export default function EducationalMaterials() {
 
               {/* Buttons */}
               <div className="px-3 pb-4 flex flex-col gap-2 mt-auto">
-                <button disabled className="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-400 bg-gray-100 px-3 py-1.5 rounded-md cursor-not-allowed opacity-70">
+                <a
+                  href={item.downloadLink}
+                  className="flex items-center justify-center gap-2 bg-orange-400 hover:bg-[#e67e00] text-white font-bold text-xs py-2.5 rounded-lg transition-colors duration-200 shadow-sm uppercase tracking-wide"
+                >
                   <FaDownload className="w-3 h-3" />
-                  Coming Soon
-                </button>
+                  Download Sample
+                </a>
                 <a
                   href={item.whatsappLink}
                   target="_blank"

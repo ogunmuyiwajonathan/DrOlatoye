@@ -14,8 +14,8 @@ export default function Hero() {
           
           {/* LEFT COLUMN */}
           <motion.div
-            initial={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 0, x: -80 }}
-            whileInView={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 1, x: 0 }}
+            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+            whileInView={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.65, ease: 'easeOut' }}
           >
@@ -118,8 +118,8 @@ export default function Hero() {
           {/* RIGHT: Transform card */}
           <motion.div
             className="flex lg:flex justify-center"
-            initial={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 0, x: 80 }}
-            whileInView={prefersReducedMotion ? { opacity: 1, x: 0 } : { opacity: 1, x: 0 }}
+            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
+            whileInView={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.65, ease: 'easeOut' }}
           >
@@ -160,7 +160,7 @@ export default function Hero() {
                   href="https://wa.me/2348054104962" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="block bg-[#00db40] rounded-xl px-5 py-3.5 lg:py-2 sm:px-1 sm:py-1 hover:bg-[#00c038] btn-press"
+                  className="block bg-[#00db40] rounded-xl px-4 py-3 sm:px-5 sm:py-3.5 lg:py-2 hover:bg-[#00c038] btn-press"
                 >
                   <div className="flex items-center justify-center gap-2 mb-0.5">
                     <svg className="w-6 h-6 sm:w-8 sm:h-8 text-white/80" fill="currentColor" viewBox="0 0 24 24">

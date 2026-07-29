@@ -37,7 +37,7 @@ export default function WhatIDoForSchools() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading Badge */}
         <div className="flex justify-center mb-12">
-          <span className="inline-block bg-[#2E7D32] text-white text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider px-5 sm:px-6 py-3 rounded-lg whitespace-nowrap w-fit">
+          <span className="inline-block bg-[#2E7D32] text-white text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider px-4 sm:px-6 py-3 rounded-lg text-center w-fit">
             What I Do For Schools
           </span>
         </div>
